@@ -1,0 +1,16 @@
+{
+  "name": "mobile-web-testing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Тестирование мобильных версий веб-приложений: эмуляция устройств, сети и ориентации в Chrome",
+  "scripts": {
+    "survey": "node scripts/survey.mjs",
+    "scenarios": "node scripts/scenarios.mjs"
+  },
+  "author": "Alevtina Timeeva",
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
