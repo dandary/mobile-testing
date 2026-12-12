@@ -45,7 +45,7 @@
 | [`bugs/bug-reports.md`](bugs/bug-reports.md) | 6 баг-репортов со скриншотами, причиной и рекомендацией |
 | [`screenshots/`](screenshots) | скриншоты-доказательства |
 | [`evidence/`](evidence) | сырые результаты замеров в JSON |
-| [`scripts/`](scripts) | `survey.mjs` — замеры вёрстки на 5 устройствах; `scenarios.mjs` — пользовательские сценарии |
+| [`scripts/`](scripts) | `survey.mjs` — замеры вёрстки на 4 устройствах в 5 конфигурациях; `scenarios.mjs` — пользовательские сценарии |
 
 ## Что проверялось
 
@@ -60,7 +60,7 @@
 
 ```bash
 npm install
-npm run survey     # скриншоты и замеры на 5 устройствах → evidence/
+npm run survey     # скриншоты и замеры: 4 устройства, 5 конфигураций → evidence/
 npm run scenarios  # 11 пользовательских сценариев
 ```
 
