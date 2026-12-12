@@ -1,0 +1,439 @@
+{
+  "calcalc | Galaxy S9+ | portrait": {
+    "viewport": {
+      "width": 320,
+      "height": 2386
+    },
+    "documentWidth": 1160,
+    "horizontalScroll": true,
+    "viewportMeta": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+    "overflow": [
+      "main «Счётчик калорий Пол Мужчина Же» right=1160",
+      "div «Счётчик калорий Пол Мужчина Же» right=1160",
+      "article «Счётчик калорий Пол Мужчина Же» right=860",
+      "h1 «Счётчик калорий» right=860",
+      "form «Пол Мужчина Женщина Физические» right=860"
+    ],
+    "tapTargets": {
+      "total": 15,
+      "small": 9,
+      "examples": [
+        "label «Возраст» 126×41",
+        "label «Рост» 70×41",
+        "label «Вес» 55×41",
+        "label «Минимальная» 172×26",
+        "label «Низкая» 104×26",
+        "label «Средняя» 117×26",
+        "label «Высокая» 117×26",
+        "label «Очень высокая» 183×26"
+      ]
+    },
+    "smallText": {
+      "count": 0,
+      "examples": []
+    },
+    "inputs": [
+      "input#age «0» type=text inputmode=numeric autocomplete=off",
+      "input#height «0» type=text inputmode=numeric autocomplete=off",
+      "input#weight «0» type=text inputmode=numeric autocomplete=off"
+    ],
+    "timing": {
+      "domContentLoaded": 914,
+      "load": 1008
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "failedRequests": []
+  },
+  "calcalc | iPhone 13 | portrait": {
+    "viewport": {
+      "width": 390,
+      "height": 1975
+    },
+    "documentWidth": 1160,
+    "horizontalScroll": true,
+    "viewportMeta": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+    "overflow": [
+      "main «Счётчик калорий Пол Мужчина Же» right=1160",
+      "div «Счётчик калорий Пол Мужчина Же» right=1160",
+      "article «Счётчик калорий Пол Мужчина Же» right=860",
+      "h1 «Счётчик калорий» right=860",
+      "form «Пол Мужчина Женщина Физические» right=860"
+    ],
+    "tapTargets": {
+      "total": 15,
+      "small": 9,
+      "examples": [
+        "label «Возраст» 126×41",
+        "label «Рост» 70×41",
+        "label «Вес» 55×41",
+        "label «Минимальная» 172×26",
+        "label «Низкая» 104×26",
+        "label «Средняя» 117×26",
+        "label «Высокая» 117×26",
+        "label «Очень высокая» 183×26"
+      ]
+    },
+    "smallText": {
+      "count": 0,
+      "examples": []
+    },
+    "inputs": [
+      "input#age «0» type=text inputmode=numeric autocomplete=off",
+      "input#height «0» type=text inputmode=numeric autocomplete=off",
+      "input#weight «0» type=text inputmode=numeric autocomplete=off"
+    ],
+    "timing": {
+      "domContentLoaded": 887,
+      "load": 963
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "calcalc | Pixel 7 | portrait": {
+    "viewport": {
+      "width": 412,
+      "height": 2363
+    },
+    "documentWidth": 1160,
+    "horizontalScroll": true,
+    "viewportMeta": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+    "overflow": [
+      "main «Счётчик калорий Пол Мужчина Же» right=1160",
+      "div «Счётчик калорий Пол Мужчина Же» right=1160",
+      "article «Счётчик калорий Пол Мужчина Же» right=860",
+      "h1 «Счётчик калорий» right=860",
+      "form «Пол Мужчина Женщина Физические» right=860"
+    ],
+    "tapTargets": {
+      "total": 15,
+      "small": 9,
+      "examples": [
+        "label «Возраст» 126×41",
+        "label «Рост» 70×41",
+        "label «Вес» 55×41",
+        "label «Минимальная» 172×26",
+        "label «Низкая» 104×26",
+        "label «Средняя» 117×26",
+        "label «Высокая» 117×26",
+        "label «Очень высокая» 183×26"
+      ]
+    },
+    "smallText": {
+      "count": 0,
+      "examples": []
+    },
+    "inputs": [
+      "input#age «0» type=text inputmode=numeric autocomplete=off",
+      "input#height «0» type=text inputmode=numeric autocomplete=off",
+      "input#weight «0» type=text inputmode=numeric autocomplete=off"
+    ],
+    "timing": {
+      "domContentLoaded": 818,
+      "load": 909
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "calcalc | Pixel 7 | landscape": {
+    "viewport": {
+      "width": 839,
+      "height": 570
+    },
+    "documentWidth": 1160,
+    "horizontalScroll": true,
+    "viewportMeta": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+    "overflow": [
+      "main «Счётчик калорий Пол Мужчина Же» right=1160",
+      "div «Счётчик калорий Пол Мужчина Же» right=1160",
+      "article «Счётчик калорий Пол Мужчина Же» right=860",
+      "h1 «Счётчик калорий» right=860",
+      "form «Пол Мужчина Женщина Физические» right=860"
+    ],
+    "tapTargets": {
+      "total": 15,
+      "small": 9,
+      "examples": [
+        "label «Возраст» 126×41",
+        "label «Рост» 70×41",
+        "label «Вес» 55×41",
+        "label «Минимальная» 172×26",
+        "label «Низкая» 104×26",
+        "label «Средняя» 117×26",
+        "label «Высокая» 117×26",
+        "label «Очень высокая» 183×26"
+      ]
+    },
+    "smallText": {
+      "count": 0,
+      "examples": []
+    },
+    "inputs": [
+      "input#age «0» type=text inputmode=numeric autocomplete=off",
+      "input#height «0» type=text inputmode=numeric autocomplete=off",
+      "input#weight «0» type=text inputmode=numeric autocomplete=off"
+    ],
+    "timing": {
+      "domContentLoaded": 798,
+      "load": 954
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "calcalc | Galaxy Tab S4 | portrait": {
+    "viewport": {
+      "width": 712,
+      "height": 1855
+    },
+    "documentWidth": 1161,
+    "horizontalScroll": true,
+    "viewportMeta": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+    "overflow": [
+      "main «Счётчик калорий Пол Мужчина Же» right=1160",
+      "div «Счётчик калорий Пол Мужчина Же» right=1160",
+      "article «Счётчик калорий Пол Мужчина Же» right=860",
+      "h1 «Счётчик калорий» right=860",
+      "form «Пол Мужчина Женщина Физические» right=860"
+    ],
+    "tapTargets": {
+      "total": 15,
+      "small": 9,
+      "examples": [
+        "label «Возраст» 126×41",
+        "label «Рост» 70×41",
+        "label «Вес» 55×41",
+        "label «Минимальная» 172×26",
+        "label «Низкая» 104×26",
+        "label «Средняя» 117×26",
+        "label «Высокая» 117×26",
+        "label «Очень высокая» 183×26"
+      ]
+    },
+    "smallText": {
+      "count": 0,
+      "examples": []
+    },
+    "inputs": [
+      "input#age «0» type=text inputmode=numeric autocomplete=off",
+      "input#height «0» type=text inputmode=numeric autocomplete=off",
+      "input#weight «0» type=text inputmode=numeric autocomplete=off"
+    ],
+    "timing": {
+      "domContentLoaded": 851,
+      "load": 998
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "arcane-forge | Galaxy S9+ | portrait": {
+    "viewport": {
+      "width": 320,
+      "height": 658
+    },
+    "documentWidth": 320,
+    "horizontalScroll": false,
+    "viewportMeta": "width=device-width, initial-scale=1.0",
+    "overflow": [],
+    "tapTargets": {
+      "total": 29,
+      "small": 27,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 106×35",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 154×35",
+        "a «CC BY 4.0» 39×11",
+        "label «ИМЯ ГЕРОЯ» 238×16",
+        "label «РАСА» 238×16",
+        "select#race «Человек Дварф (холмовой) Дварф» 238×41",
+        "label «КЛАСС» 238×16",
+        "select#class «Варвар Бард Жрец Друид Воин Мо» 238×41"
+      ]
+    },
+    "smallText": {
+      "count": 4,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 11px",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 11px",
+        "p «Стиль DiceBear «Adventurer» (C» 10px",
+        "a «CC BY 4.0» 10px"
+      ]
+    },
+    "inputs": [
+      "input#hero-name «Назови искателя приключений…» type=text inputmode=— autocomplete=—"
+    ],
+    "timing": {
+      "domContentLoaded": 892,
+      "load": 892
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "arcane-forge | iPhone 13 | portrait": {
+    "viewport": {
+      "width": 390,
+      "height": 664
+    },
+    "documentWidth": 390,
+    "horizontalScroll": false,
+    "viewportMeta": "width=device-width, initial-scale=1.0",
+    "overflow": [],
+    "tapTargets": {
+      "total": 29,
+      "small": 27,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 106×35",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 154×35",
+        "a «CC BY 4.0» 39×11",
+        "label «ИМЯ ГЕРОЯ» 308×16",
+        "label «РАСА» 308×16",
+        "select#race «Человек Дварф (холмовой) Дварф» 308×41",
+        "label «КЛАСС» 308×16",
+        "select#class «Варвар Бард Жрец Друид Воин Мо» 308×41"
+      ]
+    },
+    "smallText": {
+      "count": 4,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 11px",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 11px",
+        "p «Стиль DiceBear «Adventurer» (C» 10px",
+        "a «CC BY 4.0» 10px"
+      ]
+    },
+    "inputs": [
+      "input#hero-name «Назови искателя приключений…» type=text inputmode=— autocomplete=—"
+    ],
+    "timing": {
+      "domContentLoaded": 614,
+      "load": 614
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "arcane-forge | Pixel 7 | portrait": {
+    "viewport": {
+      "width": 412,
+      "height": 839
+    },
+    "documentWidth": 412,
+    "horizontalScroll": false,
+    "viewportMeta": "width=device-width, initial-scale=1.0",
+    "overflow": [],
+    "tapTargets": {
+      "total": 29,
+      "small": 27,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 106×35",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 154×35",
+        "a «CC BY 4.0» 39×11",
+        "label «ИМЯ ГЕРОЯ» 330×16",
+        "label «РАСА» 330×16",
+        "select#race «Человек Дварф (холмовой) Дварф» 330×41",
+        "label «КЛАСС» 330×16",
+        "select#class «Варвар Бард Жрец Друид Воин Мо» 330×41"
+      ]
+    },
+    "smallText": {
+      "count": 4,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 11px",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 11px",
+        "p «Стиль DiceBear «Adventurer» (C» 10px",
+        "a «CC BY 4.0» 10px"
+      ]
+    },
+    "inputs": [
+      "input#hero-name «Назови искателя приключений…» type=text inputmode=— autocomplete=—"
+    ],
+    "timing": {
+      "domContentLoaded": 638,
+      "load": 638
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "arcane-forge | Pixel 7 | landscape": {
+    "viewport": {
+      "width": 839,
+      "height": 412
+    },
+    "documentWidth": 839,
+    "horizontalScroll": false,
+    "viewportMeta": "width=device-width, initial-scale=1.0",
+    "overflow": [],
+    "tapTargets": {
+      "total": 29,
+      "small": 27,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 106×35",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 154×35",
+        "a «CC BY 4.0» 39×11",
+        "label «ИМЯ ГЕРОЯ» 533×16",
+        "label «РАСА» 757×16",
+        "select#race «Человек Дварф (холмовой) Дварф» 757×41",
+        "label «КЛАСС» 757×16",
+        "select#class «Варвар Бард Жрец Друид Воин Мо» 757×41"
+      ]
+    },
+    "smallText": {
+      "count": 4,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 11px",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 11px",
+        "p «Стиль DiceBear «Adventurer» (C» 10px",
+        "a «CC BY 4.0» 10px"
+      ]
+    },
+    "inputs": [
+      "input#hero-name «Назови искателя приключений…» type=text inputmode=— autocomplete=—"
+    ],
+    "timing": {
+      "domContentLoaded": 576,
+      "load": 576
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "arcane-forge | Galaxy Tab S4 | portrait": {
+    "viewport": {
+      "width": 712,
+      "height": 1138
+    },
+    "documentWidth": 712,
+    "horizontalScroll": false,
+    "viewportMeta": "width=device-width, initial-scale=1.0",
+    "overflow": [],
+    "tapTargets": {
+      "total": 29,
+      "small": 27,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 106×35",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 154×35",
+        "a «CC BY 4.0» 39×11",
+        "label «ИМЯ ГЕРОЯ» 630×16",
+        "label «РАСА» 630×16",
+        "select#race «Человек Дварф (холмовой) Дварф» 630×41",
+        "label «КЛАСС» 630×16",
+        "select#class «Варвар Бард Жрец Друид Воин Мо» 630×41"
+      ]
+    },
+    "smallText": {
+      "count": 4,
+      "examples": [
+        "button «КАК У ГЕРОЯ» 11px",
+        "button «СЛУЧАЙНЫЙ ОБЛИК» 11px",
+        "p «Стиль DiceBear «Adventurer» (C» 10px",
+        "a «CC BY 4.0» 10px"
+      ]
+    },
+    "inputs": [
+      "input#hero-name «Назови искателя приключений…» type=text inputmode=— autocomplete=—"
+    ],
+    "timing": {
+      "domContentLoaded": 640,
+      "load": 640
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  }
+}
